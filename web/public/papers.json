@@ -1,6 +1,21 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-24",
   "papers": [
+    {
+      "id": "crossref:10.1287/mnsc.2023.02602",
+      "title": "Stockouts and the Success of New Products",
+      "abstract": "We investigate how stockouts of existing products influence the success of new product introductions. Our findings reveal that stockouts on incumbent items at the time a new product is launched are associated with higher sales of the new product for at least six months. This positive spillover is specific to new products and is most potent at the start of the product life cycle. To establish causality, we use instrumental variables based on historical stockouts and contemporaneous stockouts in other stores. Analysis of individual-level transaction data corroborates a trial-and-adoption mechanism: Stockouts of existing items prompt consumers to trial the new product, leading to increased repeat purchasing. By identifying inventory as a driver of product trial, this research highlights the importance of strategically timing new product launches and documents a previously unrecognized tradeoff for inventory policies. \n                   This paper was accepted by David Simchi-Levi, marketing. \n                   Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2023.02602 .",
+      "url": "https://doi.org/10.1287/mnsc.2023.02602",
+      "source": "OR-Journal",
+      "journal": "Management Science",
+      "publishedAt": "",
+      "date": "2026-11-24",
+      "title_zh": "Stockouts and the Success of New Products",
+      "contribution_zh": "",
+      "value_zh": "",
+      "keywords": [],
+      "score": 6
+    },
     {
       "id": "2611.23613v1",
       "title": "MANGO Arena: Same Seeds, Different Chains Evaluating LLM Agents in a Disrupted Supply Chain",
