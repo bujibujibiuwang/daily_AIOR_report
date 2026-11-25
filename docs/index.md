@@ -1,7 +1,30 @@
 ---
 layout: default
 ---
-2026-11-24
+2026-11-25
+
+
+### Preflight: Agentic Last-Mile Verification for AI Software Supply Chains
+- **英文标题**: Preflight: Agentic Last-Mile Verification for AI Software Supply Chains
+- **来源**: 📄 arXiv  ⭐ 6/10
+- **作者**: Yaman Jandali, Nojan Sheybani, Farinaz Koushanfar
+- **论文链接**: https://arxiv.org/abs/2611.31110v1
+---
+
+### Agentic Discovery of Simple Symbolic Inventory Policies
+- **英文标题**: Agentic Discovery of Simple Symbolic Inventory Policies
+- **来源**: 📄 arXiv  ⭐ 6/10
+- **作者**: Xi Chen, Yuze Chen, Baichuan Mo
+- **论文链接**: https://arxiv.org/abs/2611.29440v1
+---
+
+### A hybrid Graph-based Machine Learning Model for predicting Delivery Times in Supply Chain Logistics
+- **英文标题**: A hybrid Graph-based Machine Learning Model for predicting Delivery Times in Supply Chain Logistics
+- **来源**: 📄 arXiv  ⭐ 6/10
+- **作者**: Mattia Volpato, Andrea Giuseppe Landella, Bruno Puzzolante
+- **论文链接**: https://arxiv.org/abs/2611.28467v1
+---
+## 📅 2026-11-24
 
 
 ### Stockouts and the Success of New Products
@@ -190,6 +213,3 @@ layout: default
 - **作者**: Baris Ata, Yufan Chen, Robert Montgomery
 - **论文链接**: https://arxiv.org/abs/2610.32051v1
 ---
-## 📅 2026-10-25
-
-今日无新增 OR 相关研究

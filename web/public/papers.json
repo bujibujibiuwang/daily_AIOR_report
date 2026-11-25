@@ -1,6 +1,63 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-11-25",
   "papers": [
+    {
+      "id": "2611.31110v1",
+      "title": "Preflight: Agentic Last-Mile Verification for AI Software Supply Chains",
+      "summary": "Software dependencies execute within the trust boundary of downstream applications, yet provenance, static analysis, and package-level behavioral approaches do not directly determine how a released artifact behaves for a specific program. We present Preflight, a program-scoped pre-execution verifier for Python dependencies that extracts application-referenced symbols, iteratively synthesizes and validates function-level harnesses, executes resolved artifacts in a restricted environment, records behavioral fingerprints, and compares target behavior against prior versions when suitable baselines exist. We evaluate Preflight on four real software-supply-chain incidents under five application contexts, a 100-package benign corpus, and a controlled function-level versus import-only ablation. Preflight returns malicious verdicts in four incident contexts and a clean verdict in the LiteLLM client context, where the affected proxy-server path is not exercised. All 100 evaluated benign packages receive clean verdicts, with zero observed false positives. In a controlled ablation on Ultralytics and ctx, function-level harnesses expose malicious behavior in both incidents, whereas import-only probing exposes neither. Together, these results show that conditioning behavioral verification on the downstream program can expose security-relevant dependency behavior while remaining selective on benign workloads.",
+      "authors": [
+        "Yaman Jandali",
+        "Nojan Sheybani",
+        "Farinaz Koushanfar",
+        "Tara Javidi"
+      ],
+      "link": "https://arxiv.org/abs/2611.31110v1",
+      "source": "arxiv",
+      "date": "2026-11-25",
+      "title_zh": "Preflight: Agentic Last-Mile Verification for AI Software Supply Chains",
+      "contribution_zh": "",
+      "value_zh": "",
+      "keywords": [],
+      "score": 6
+    },
+    {
+      "id": "2611.29440v1",
+      "title": "Agentic Discovery of Simple Symbolic Inventory Policies",
+      "summary": "Designing simple inventory policies becomes increasingly difficult as operational features and system configurations expand. We develop an Agentic Inventory-Policy Discovery System based on explicitly defined simple operational formula (SOF) policy and template classes. Large language models (LLMs) revise symbolic structures, while a numerical engine fits parameters separately for each instance and evaluates the induced policies. Multicriteria parent selection, state-specific operational diagnostics, and reusable symbolic motifs guide structural evolution. A three-stage progression develops shared templates across instances and configurations with varying state dimensions. Experiments on 15,600 instances spanning 50 demand distributions cover lead times, perishability, their combination, and lead times with limited customer patience. The discovered templates improve aggregate empirical performance over evaluated SOF benchmarks and are competitive with policies requiring more elaborate online computations. For a lost-sales system with a three-period lead time, we develop an average-cost decomposition and prove that, under specified demand and cost conditions, a capped dual-shortfall specialization of a discovered policy strictly outperforms every policy in the considered capped base-stock benchmark class. This analysis links the performance advantage to the discovered replenishment mechanism. Together, these results highlight the potential of agentic discovery to generate simple inventory policies with strong empirical performance and identify operational mechanisms amenable to rigorous theoretical analysis.",
+      "authors": [
+        "Xi Chen",
+        "Yuze Chen",
+        "Baichuan Mo",
+        "Jie Ying",
+        "Yuan Zhou"
+      ],
+      "link": "https://arxiv.org/abs/2611.29440v1",
+      "source": "arxiv",
+      "date": "2026-11-25",
+      "title_zh": "Agentic Discovery of Simple Symbolic Inventory Policies",
+      "contribution_zh": "",
+      "value_zh": "",
+      "keywords": [],
+      "score": 6
+    },
+    {
+      "id": "2611.28467v1",
+      "title": "A hybrid Graph-based Machine Learning Model for predicting Delivery Times in Supply Chain Logistics",
+      "summary": "Global supply chains are increasingly vulnerable to disruptions arising from external events, such as natural disasters and geopolitical crises, and from internal operational inefficiencies, including supplier delays and bottlenecks in order shipping. This work, conducted within the Horizon Europe project M4ESTRO, introduces a hybrid modelling approach combining graph theory and machine learning to represent supply chain logistics operations, with a focus on predicting delays in inbound flows between industrial suppliers and manufacturing entities. The various stages of order fulfilment are modelled through a formal mathematical framework, by defining disruption indicators computed from both historical and real-time data drawn from heterogeneous sources, including traffic and weather conditions and supplier dispatch readiness. Building on a graph-based representation of the supply chain, stochastic methods based on Markov chains are applied to estimate delivery times, detect schedule deviations, quantify prediction uncertainty, and produce interpretable metrics to support operational decision-making. Within the M4ESTRO project, the proposed framework was applied to build a web application for real-time tracking of inbound logistics, and was validated in a use case with an industrial project partner. The web application successfully enabled early detection of logistics disruptions along the supply chain and provided stakeholders with the visibility needed to act before delays propagated. The underlying model proved effective as the basis of a resilient, data-driven logistics tracking system, aligned with the digital transformation objectives of industry and with Manufacturing-as-a-Service paradigms.",
+      "authors": [
+        "Mattia Volpato",
+        "Andrea Giuseppe Landella",
+        "Bruno Puzzolante"
+      ],
+      "link": "https://arxiv.org/abs/2611.28467v1",
+      "source": "arxiv",
+      "date": "2026-11-25",
+      "title_zh": "A hybrid Graph-based Machine Learning Model for predicting Delivery Times in Supply Chain Logistics",
+      "contribution_zh": "",
+      "value_zh": "",
+      "keywords": [],
+      "score": 6
+    },
     {
       "id": "crossref:10.1287/mnsc.2023.02602",
       "title": "Stockouts and the Success of New Products",
