@@ -1,7 +1,10 @@
 ---
 layout: default
 ---
-2026-11-29
+2026-11-30
+
+今日无新增 OR 相关研究
+## 📅 2026-11-29
 
 今日无新增 OR 相关研究
 ## 📅 2026-11-28
@@ -204,6 +207,3 @@ layout: default
 - **作者**: Tinghan Ye, Amira Hijazi, Pascal Van Hentenryck
 - **论文链接**: https://arxiv.org/abs/2610.38046v1
 ---
-## 📅 2026-10-30
-
-今日无新增 OR 相关研究
