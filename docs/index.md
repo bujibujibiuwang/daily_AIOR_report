@@ -1,7 +1,37 @@
 ---
 layout: default
 ---
-2026-12-01
+2026-12-02
+
+
+### A Multi-Criteria Decision Support Framework for Agricultural Fuel Demand Forecasting: Comparative Analysis of Machine Learning Approaches with Domain-Specific Feature Engineering
+- **英文标题**: A Multi-Criteria Decision Support Framework for Agricultural Fuel Demand Forecasting: Comparative Analysis of Machine Learning Approaches with Domain-Specific Feature Engineering
+- **来源**: 📄 arXiv  ⭐ 6/10
+- **作者**: Mustafa Çoban, Hüseyin Oktay Altun, Semih Yumusak
+- **论文链接**: https://arxiv.org/abs/2612.00095v1
+---
+
+### Sales Forecasting Using High-Performance Computing
+- **英文标题**: Sales Forecasting Using High-Performance Computing
+- **来源**: 📄 arXiv  ⭐ 6/10
+- **作者**: Sowmya Bhatraju, Pavan Ghantasala, Yu Lin Tai
+- **论文链接**: https://arxiv.org/abs/2611.40412v1
+---
+
+### How LLM Ordering Agents Respond to Imperfect Typhoon Warnings in a Multi-Echelon Supply Chain
+- **英文标题**: How LLM Ordering Agents Respond to Imperfect Typhoon Warnings in a Multi-Echelon Supply Chain
+- **来源**: 📄 arXiv  ⭐ 6/10
+- **作者**: Hanseon Joo, Minjong Cheon
+- **论文链接**: https://arxiv.org/abs/2611.39259v1
+---
+
+### Neuro-Symbolic Reasoning for Electronics Supply Chain Knowledge Graphs
+- **英文标题**: Neuro-Symbolic Reasoning for Electronics Supply Chain Knowledge Graphs
+- **来源**: 📄 arXiv  ⭐ 6/10
+- **作者**: Fatemeh Elhambakhsh, Arquimedes Canedo, Arun Ramamurthy
+- **论文链接**: https://arxiv.org/abs/2611.39033v1
+---
+## 📅 2026-12-01
 
 
 ### Continual Test-Time learning in Supply Chain
@@ -188,8 +218,5 @@ layout: default
 
 今日无新增 OR 相关研究
 ## 📅 2026-11-02
-
-今日无新增 OR 相关研究
-## 📅 2026-11-01
 
 今日无新增 OR 相关研究

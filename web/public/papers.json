@@ -1,6 +1,84 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "papers": [
+    {
+      "id": "2612.00095v1",
+      "title": "A Multi-Criteria Decision Support Framework for Agricultural Fuel Demand Forecasting: Comparative Analysis of Machine Learning Approaches with Domain-Specific Feature Engineering",
+      "summary": "This study presents a comprehensive multi-criteria decision support framework for agricultural fuel demand prediction using machine learning algorithms. The research utilizes real operational data from Tarnet A.S., comprising 21,187 daily transaction records collected from agricultural cooperatives in Antalya, Türkiye, spanning from 2019 to 2021. A novel Agricultural Fuel Demand Feature Taxonomy (AFDFT) is proposed, organizing 844 features into five hierarchical categories: temporal, agricultural activity, operational, environmental, and economic factors. Eight machine learning algorithms were systematically evaluated using a multi-criteria approach that considers accuracy, statistical significance, effect size, and performance stability. The XGBoost algorithm emerged as the optimal solution, achieving 78.01% classification accuracy with statistically significant superiority (Friedman test chi(7)= 23.15, P<0.01) and small to large effect sizes (Cohen's d ranging from 0.42 to 12.84). The framework demonstrates practical applicability for decision support in agricultural fuel management, providing actionable insights for resource optimization in the agricultural sector.",
+      "authors": [
+        "Mustafa Çoban",
+        "Hüseyin Oktay Altun",
+        "Semih Yumusak"
+      ],
+      "link": "https://arxiv.org/abs/2612.00095v1",
+      "source": "arxiv",
+      "date": "2026-12-02",
+      "title_zh": "A Multi-Criteria Decision Support Framework for Agricultural Fuel Demand Forecasting: Comparative Analysis of Machine Learning Approaches with Domain-Specific Feature Engineering",
+      "contribution_zh": "",
+      "value_zh": "",
+      "keywords": [],
+      "score": 6
+    },
+    {
+      "id": "2611.40412v1",
+      "title": "Sales Forecasting Using High-Performance Computing",
+      "summary": "This paper aims to improve inventory management and assortment planning of a national retailer through reliable and efficient sales forecasting. It builds on the \"bottoms-up approach\" model currently used by the company by creating a robust regression model with optimal interaction terms, feature engineering, and hyper-parameter tuning using high-performance computing. Exploratory data analysis was performed on three categories of data (batteries, brakes, and filters), which provided information about the demographics of customers, the geography of the store regions, gross revenue, and quantity sold for the past two years at a unique SKU-store combination. Data aggregation and other transformations were done as per business requirements and for ease of modeling. Advanced programming was performed using the Bell cluster and Dask machine learning libraries. Several feature engineering experiments were carried out to create second-degree interaction terms, PCA analysis, and so on. The response variable was predicted by building several models such as linear regression, lasso regression, and OLS. The final regression model selected has the highest adjusted R-square and least root mean square error, which were the two metrics defined for m",
+      "authors": [
+        "Sowmya Bhatraju",
+        "Pavan Ghantasala",
+        "Yu Lin Tai",
+        "Ashutosh Porwal",
+        "Swati Srivastava",
+        "Vineet Suhas Soni",
+        "Yang Wang"
+      ],
+      "link": "https://arxiv.org/abs/2611.40412v1",
+      "source": "arxiv",
+      "date": "2026-12-02",
+      "title_zh": "Sales Forecasting Using High-Performance Computing",
+      "contribution_zh": "",
+      "value_zh": "",
+      "keywords": [],
+      "score": 6
+    },
+    {
+      "id": "2611.39259v1",
+      "title": "How LLM Ordering Agents Respond to Imperfect Typhoon Warnings in a Multi-Echelon Supply Chain",
+      "summary": "Large language model (LLM) agents are increasingly studied as supply chain ordering agents. However, it is not known how these agents respond to a probabilistic warning of an exceptional event such as a typhoon. We test them in a four-echelon beer-game supply chain with an import port, under a typhoon warning revised as the storm approaches. Port suspension and recovery are based on a statistical analysis of past typhoon tracks and daily ship arrivals. An order-up-to policy and an ordering rule estimated from human beer-game players serve as the benchmarks. In the benchmarks, the importer gains a little by stocking up slightly. Facing the same warnings, however, the LLM agents order up to about four times as many extra units as a benchmark chain whose buffer equals the expected shortage, and most stock up even at the retailer and wholesaler, which the port does not supply directly. On average the warning raises the cost of every LLM chain, while it lowers the cost of the best benchmark. The rise is significant for two of the four models, whose chains pay more on every demand path. Even when the warning proves right and the port suspends, it does not measurably lower the cost of any LLM chain. By testing and comparing LLM ordering agents in a simulated typhoon, this study shows that a warning can raise the cost of a supply chain they run.",
+      "authors": [
+        "Hanseon Joo",
+        "Minjong Cheon"
+      ],
+      "link": "https://arxiv.org/abs/2611.39259v1",
+      "source": "arxiv",
+      "date": "2026-12-02",
+      "title_zh": "How LLM Ordering Agents Respond to Imperfect Typhoon Warnings in a Multi-Echelon Supply Chain",
+      "contribution_zh": "",
+      "value_zh": "",
+      "keywords": [],
+      "score": 6
+    },
+    {
+      "id": "2611.39033v1",
+      "title": "Neuro-Symbolic Reasoning for Electronics Supply Chain Knowledge Graphs",
+      "summary": "Electronics procurement asks whether a part will be in stock, whether an offer will keep an active lifecycle status and whether searches for a part will exceed a threshold in the coming weeks. The relevant data are large tables of part searches and offer listings, observed sparsely, in which most states persist between observations. We construct a temporal property graph of component availability from 632 million search records, with billions of versioned offer states and daily search edges, and read it as thresholded temporal atoms: a stock or lifecycle state of a part or offer on a target day, or a search count over a window, as seen from a weekly anchor. We forecast the unobserved atoms with a temporal extension of a neural Markov logic network whose rules, recurrent graph encoder and change-weighted objective are defined over time. On a slice with 0.4 million entities and 178 million temporal facts, one inference pass scores the 32.7 million atoms of three held-out weeks in 16.5 seconds. We evaluate three tasks separately. In classification of all test atoms, the last observation agrees with more than 90 percent of held-out labels, so a persistence reference stays slightly ahead on discrimination, while our model has less than half its negative log-likelihood. In filtered ranking, with ties counted against the scorer, our model doubles the mean reciprocal rank of persistence. In the detection of changes that the last observation misses, such as a stockout, measured on a sample enriched for errors of that reference, our model reaches an AUC-ROC of 0.61 on these errors against 0.55 for a large language model agent querying the graph with Cypher and 0.51 for a raw value rule, while the agent is more accurate where the reference is right.",
+      "authors": [
+        "Fatemeh Elhambakhsh",
+        "Arquimedes Canedo",
+        "Arun Ramamurthy",
+        "Hyunjee Jin",
+        "Aleksandar Bradic",
+        "Hyunwoong Ko"
+      ],
+      "link": "https://arxiv.org/abs/2611.39033v1",
+      "source": "arxiv",
+      "date": "2026-12-02",
+      "title_zh": "Neuro-Symbolic Reasoning for Electronics Supply Chain Knowledge Graphs",
+      "contribution_zh": "",
+      "value_zh": "",
+      "keywords": [],
+      "score": 6
+    },
     {
       "id": "2611.37206v1",
       "title": "Continual Test-Time learning in Supply Chain",
