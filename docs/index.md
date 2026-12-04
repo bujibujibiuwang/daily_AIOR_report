@@ -1,7 +1,23 @@
 ---
 layout: default
 ---
-2026-12-02
+2026-12-04
+
+
+### Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts
+- **英文标题**: Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts
+- **来源**: 📄 arXiv  ⭐ 6/10
+- **作者**: Adolfo Gonzalez, Victor Parada
+- **论文链接**: https://arxiv.org/abs/2612.04348v1
+---
+
+### Neuro-Symbolic Reasoning for Electronics Supply Chain Knowledge Graphs
+- **英文标题**: Neuro-Symbolic Reasoning for Electronics Supply Chain Knowledge Graphs
+- **来源**: 📄 arXiv  ⭐ 6/10
+- **作者**: Fatemeh Elhambakhsh, Arquimedes Canedo, Arun Ramamurthy
+- **论文链接**: https://arxiv.org/abs/2611.39033v2
+---
+## 📅 2026-12-02
 
 
 ### A Multi-Criteria Decision Support Framework for Agricultural Fuel Demand Forecasting: Comparative Analysis of Machine Learning Approaches with Domain-Specific Feature Engineering
@@ -214,9 +230,3 @@ layout: default
 - **作者**: Yimin Tang, Han Zhang, Shao-Hung Chan
 - **论文链接**: https://arxiv.org/abs/2611.02391v1
 ---
-## 📅 2026-11-03
-
-今日无新增 OR 相关研究
-## 📅 2026-11-02
-
-今日无新增 OR 相关研究
