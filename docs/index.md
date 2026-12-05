@@ -1,7 +1,10 @@
 ---
 layout: default
 ---
-2026-12-04
+2026-12-05
+
+今日无新增 OR 相关研究
+## 📅 2026-12-04
 
 
 ### Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts
@@ -221,12 +224,3 @@ layout: default
 ## 📅 2026-11-05
 
 今日无新增 OR 相关研究
-## 📅 2026-11-04
-
-
-### Late Autumn: LLM Agents Specialize a General Multi-Robot Planner for One Warehouse
-- **英文标题**: Late Autumn: LLM Agents Specialize a General Multi-Robot Planner for One Warehouse
-- **来源**: 📄 arXiv  ⭐ 6/10
-- **作者**: Yimin Tang, Han Zhang, Shao-Hung Chan
-- **论文链接**: https://arxiv.org/abs/2611.02391v1
----
