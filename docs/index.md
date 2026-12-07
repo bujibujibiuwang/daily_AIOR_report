@@ -1,7 +1,10 @@
 ---
 layout: default
 ---
-2026-12-06
+2026-12-07
+
+今日无新增 OR 相关研究
+## 📅 2026-12-06
 
 今日无新增 OR 相关研究
 ## 📅 2026-12-05
@@ -216,11 +219,3 @@ layout: default
 ## 📅 2026-11-07
 
 今日无新增 OR 相关研究
-## 📅 2026-11-06
-
-
-### Sourcing with Demand Updates
-- **英文标题**: Sourcing with Demand Updates
-- **来源**: OR-Journal  ⭐ 6/10
-- **论文链接**: https://doi.org/10.1287/mnsc.2024.04692
----
