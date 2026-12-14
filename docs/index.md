@@ -1,7 +1,10 @@
 ---
 layout: default
 ---
-2026-12-13
+2026-12-14
+
+今日无新增 OR 相关研究
+## 📅 2026-12-13
 
 今日无新增 OR 相关研究
 ## 📅 2026-12-12
@@ -197,6 +200,3 @@ layout: default
 - **作者**: Durga Sandeep Saluru, Lanchen Song, Aditya Kumaran
 - **论文链接**: https://arxiv.org/abs/2611.14671v1
 ---
-## 📅 2026-11-13
-
-今日无新增 OR 相关研究
