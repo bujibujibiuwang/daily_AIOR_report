@@ -1,7 +1,10 @@
 ---
 layout: default
 ---
-2026-12-15
+2026-12-16
+
+今日无新增 OR 相关研究
+## 📅 2026-12-15
 
 
 ### Delay-Aware Credit Assignment for Policy Gradient Methods in Inventory Control
@@ -181,8 +184,5 @@ layout: default
 
 今日无新增 OR 相关研究
 ## 📅 2026-11-16
-
-今日无新增 OR 相关研究
-## 📅 2026-11-15
 
 今日无新增 OR 相关研究
