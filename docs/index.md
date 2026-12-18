@@ -1,7 +1,10 @@
 ---
 layout: default
 ---
-2026-12-17
+2026-12-18
+
+今日无新增 OR 相关研究
+## 📅 2026-12-17
 
 今日无新增 OR 相关研究
 ## 📅 2026-12-16
@@ -183,6 +186,3 @@ layout: default
 - **作者**: Enhui Li, Yuan Cheng, Peiting Han
 - **论文链接**: https://arxiv.org/abs/2611.19917v1
 ---
-## 📅 2026-11-17
-
-今日无新增 OR 相关研究
