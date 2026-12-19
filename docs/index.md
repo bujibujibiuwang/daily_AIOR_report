@@ -1,7 +1,10 @@
 ---
 layout: default
 ---
-2026-12-18
+2026-12-19
+
+今日无新增 OR 相关研究
+## 📅 2026-12-18
 
 今日无新增 OR 相关研究
 ## 📅 2026-12-17
@@ -176,13 +179,4 @@ layout: default
 - **来源**: 📄 arXiv  ⭐ 6/10
 - **作者**: Tung Dang, The Hung Phung, Son Lam Nguyen
 - **论文链接**: https://arxiv.org/abs/2611.22921v1
----
-## 📅 2026-11-18
-
-
-### Delayed Heuristic-Behavior-Target Coupling for Off-Policy Reinforcement Learning in Inventory Control
-- **英文标题**: Delayed Heuristic-Behavior-Target Coupling for Off-Policy Reinforcement Learning in Inventory Control
-- **来源**: 📄 arXiv  ⭐ 6/10
-- **作者**: Enhui Li, Yuan Cheng, Peiting Han
-- **论文链接**: https://arxiv.org/abs/2611.19917v1
 ---
