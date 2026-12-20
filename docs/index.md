@@ -1,7 +1,10 @@
 ---
 layout: default
 ---
-2026-12-19
+2026-12-20
+
+今日无新增 OR 相关研究
+## 📅 2026-12-19
 
 今日无新增 OR 相关研究
 ## 📅 2026-12-18
@@ -170,13 +173,4 @@ layout: default
 - **来源**: 📄 arXiv  ⭐ 6/10
 - **作者**: Sara Amar
 - **论文链接**: https://arxiv.org/abs/2611.23613v1
----
-## 📅 2026-11-19
-
-
-### Action-outcome coupling: a pre-investment feasibility audit for offline reinforcement learning in supply chain operations
-- **英文标题**: Action-outcome coupling: a pre-investment feasibility audit for offline reinforcement learning in supply chain operations
-- **来源**: 📄 arXiv  ⭐ 6/10
-- **作者**: Tung Dang, The Hung Phung, Son Lam Nguyen
-- **论文链接**: https://arxiv.org/abs/2611.22921v1
 ---
