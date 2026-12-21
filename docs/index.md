@@ -1,7 +1,10 @@
 ---
 layout: default
 ---
-2026-12-20
+2026-12-21
+
+今日无新增 OR 相关研究
+## 📅 2026-12-20
 
 今日无新增 OR 相关研究
 ## 📅 2026-12-19
@@ -165,12 +168,3 @@ layout: default
 ## 📅 2026-11-21
 
 今日无新增 OR 相关研究
-## 📅 2026-11-20
-
-
-### MANGO Arena: Same Seeds, Different Chains Evaluating LLM Agents in a Disrupted Supply Chain
-- **英文标题**: MANGO Arena: Same Seeds, Different Chains Evaluating LLM Agents in a Disrupted Supply Chain
-- **来源**: 📄 arXiv  ⭐ 6/10
-- **作者**: Sara Amar
-- **论文链接**: https://arxiv.org/abs/2611.23613v1
----
