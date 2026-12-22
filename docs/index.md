@@ -1,7 +1,30 @@
 ---
 layout: default
 ---
-2026-12-21
+2026-12-22
+
+
+### Certified Taps: Private White-Box Monitoring for Agentic Supply Chains
+- **英文标题**: Certified Taps: Private White-Box Monitoring for Agentic Supply Chains
+- **来源**: 📄 arXiv  ⭐ 6/10
+- **作者**: Mark Chen, Andrés Fábrega, James Austgen
+- **论文链接**: https://arxiv.org/abs/2612.31144v1
+---
+
+### LLM-based Multi-Agent Coordination for Supply Chain Disruption Recovery under Partial Information
+- **英文标题**: LLM-based Multi-Agent Coordination for Supply Chain Disruption Recovery under Partial Information
+- **来源**: 📄 arXiv  ⭐ 6/10
+- **作者**: Ge Zheng, Guangya Hao, Lea Karbevska
+- **论文链接**: https://arxiv.org/abs/2612.30988v1
+---
+
+### Short-term multi-region electricity demand forecasting using multitasking weight-tied recursive networks with deep ensembling
+- **英文标题**: Short-term multi-region electricity demand forecasting using multitasking weight-tied recursive networks with deep ensembling
+- **来源**: 📄 arXiv  ⭐ 6/10
+- **作者**: Ammar Kamoona, Hui Song, Mahdi Jalili
+- **论文链接**: https://arxiv.org/abs/2612.29763v1
+---
+## 📅 2026-12-21
 
 今日无新增 OR 相关研究
 ## 📅 2026-12-20
@@ -163,8 +186,5 @@ layout: default
 
 今日无新增 OR 相关研究
 ## 📅 2026-11-22
-
-今日无新增 OR 相关研究
-## 📅 2026-11-21
 
 今日无新增 OR 相关研究
