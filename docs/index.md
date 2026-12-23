@@ -1,7 +1,10 @@
 ---
 layout: default
 ---
-2026-12-22
+2026-12-23
+
+今日无新增 OR 相关研究
+## 📅 2026-12-22
 
 
 ### Certified Taps: Private White-Box Monitoring for Agentic Supply Chains
@@ -183,8 +186,5 @@ layout: default
 - **论文链接**: https://doi.org/10.1287/mnsc.2023.02602
 ---
 ## 📅 2026-11-23
-
-今日无新增 OR 相关研究
-## 📅 2026-11-22
 
 今日无新增 OR 相关研究
