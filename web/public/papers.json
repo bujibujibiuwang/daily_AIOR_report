@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "papers": [
+    {
+      "id": "2612.37840v1",
+      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+      "summary": "Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs between organizations alter the build, the operating context, or the dependencies of a claim. Safety cases, provenance records, and change management can represent these relationships but leave the LLM-specific question of when earlier evidence still supports a current claim to each organization. We define the Narrative Supply Chain (NSC), a claim-centered dependency graph over the artifacts that specify, exemplify, reward, or contextualize model behavior, and the NSC Assurance Manifest, a domain profile over existing assurance formats that binds behavioral evidence to a versioned system build, a target operating domain, the behavior-shaping lineage a claim depends on, and a transfer justification after a material change. Published findings on framing, reward hacking, poisoning, distillation, and context-specific mitigations, arranged in thirteen evidence groups, show that unqualified evidence transfer is unsound for several transformation classes; they do not establish how often handoffs in practice fail in this way. The profile separates evidence applicability, support effect, and overall claim judgment and is implemented as a JSON schema with a reference validator and conformance vectors. We evaluate it analytically on three reconstructed handoffs against equally informed baseline records and on a synthetic revocation scenario, state the comparisons under which it would be refuted, and release the artifact.",
+      "authors": [
+        "Kemal Akman",
+        "Vanessa Schwarz"
+      ],
+      "link": "https://arxiv.org/abs/2612.37840v1",
+      "source": "arxiv",
+      "date": "2026-12-25",
+      "title_zh": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+      "contribution_zh": "",
+      "value_zh": "",
+      "keywords": [],
+      "score": 6
+    },
     {
       "id": "2612.31144v1",
       "title": "Certified Taps: Private White-Box Monitoring for Agentic Supply Chains",
@@ -269,21 +286,6 @@
       "source": "arxiv",
       "date": "2026-11-25",
       "title_zh": "A hybrid Graph-based Machine Learning Model for predicting Delivery Times in Supply Chain Logistics",
-      "contribution_zh": "",
-      "value_zh": "",
-      "keywords": [],
-      "score": 6
-    },
-    {
-      "id": "crossref:10.1287/mnsc.2023.02602",
-      "title": "Stockouts and the Success of New Products",
-      "abstract": "We investigate how stockouts of existing products influence the success of new product introductions. Our findings reveal that stockouts on incumbent items at the time a new product is launched are associated with higher sales of the new product for at least six months. This positive spillover is specific to new products and is most potent at the start of the product life cycle. To establish causality, we use instrumental variables based on historical stockouts and contemporaneous stockouts in other stores. Analysis of individual-level transaction data corroborates a trial-and-adoption mechanism: Stockouts of existing items prompt consumers to trial the new product, leading to increased repeat purchasing. By identifying inventory as a driver of product trial, this research highlights the importance of strategically timing new product launches and documents a previously unrecognized tradeoff for inventory policies. \n                   This paper was accepted by David Simchi-Levi, marketing. \n                   Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2023.02602 .",
-      "url": "https://doi.org/10.1287/mnsc.2023.02602",
-      "source": "OR-Journal",
-      "journal": "Management Science",
-      "publishedAt": "",
-      "date": "2026-11-24",
-      "title_zh": "Stockouts and the Success of New Products",
       "contribution_zh": "",
       "value_zh": "",
       "keywords": [],

@@ -1,7 +1,16 @@
 ---
 layout: default
 ---
-2026-12-24
+2026-12-25
+
+
+### The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs
+- **英文标题**: The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs
+- **来源**: 📄 arXiv  ⭐ 6/10
+- **作者**: Kemal Akman, Vanessa Schwarz
+- **论文链接**: https://arxiv.org/abs/2612.37840v1
+---
+## 📅 2026-12-24
 
 今日无新增 OR 相关研究
 ## 📅 2026-12-23
@@ -179,12 +188,4 @@ layout: default
 - **来源**: 📄 arXiv  ⭐ 6/10
 - **作者**: Mattia Volpato, Andrea Giuseppe Landella, Bruno Puzzolante
 - **论文链接**: https://arxiv.org/abs/2611.28467v1
----
-## 📅 2026-11-24
-
-
-### Stockouts and the Success of New Products
-- **英文标题**: Stockouts and the Success of New Products
-- **来源**: OR-Journal  ⭐ 6/10
-- **论文链接**: https://doi.org/10.1287/mnsc.2023.02602
 ---
