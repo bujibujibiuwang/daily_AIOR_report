@@ -1,7 +1,16 @@
 ---
 layout: default
 ---
-2026-12-29
+2026-12-30
+
+
+### Agentic Program Discovery with Local LLMs for Intermittent Spare-Part Demand Forecasting
+- **英文标题**: Agentic Program Discovery with Local LLMs for Intermittent Spare-Part Demand Forecasting
+- **来源**: 📄 arXiv  ⭐ 6/10
+- **作者**: Rafet Sifa, Thiago Bell, Tobias Deußer
+- **论文链接**: https://arxiv.org/abs/2612.43594v1
+---
+## 📅 2026-12-29
 
 今日无新增 OR 相关研究
 ## 📅 2026-12-28
@@ -164,8 +173,5 @@ layout: default
 - **论文链接**: https://arxiv.org/abs/2611.37206v1
 ---
 ## 📅 2026-11-30
-
-今日无新增 OR 相关研究
-## 📅 2026-11-29
 
 今日无新增 OR 相关研究
