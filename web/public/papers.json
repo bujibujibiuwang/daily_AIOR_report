@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "papers": [
+    {
+      "id": "crossref:10.1287/mnsc.2025.05068",
+      "title": "A Computational Method for Solving the Stochastic Joint Replenishment Problem in High Dimensions",
+      "abstract": "We consider a discrete-time formulation for a class of high-dimensional stochastic joint replenishment problems. First, we approximate the problem by a continuous-time impulse control problem. Exploiting connections among the impulse control problem, backward stochastic differential equations with jumps, and the stochastic target problem, we develop a novel, simulation-based computational method that relies on deep neural networks to solve the impulse control problem. Based on that solution, we propose an implementable inventory control policy for the original (discrete-time) stochastic joint replenishment problem and test it against the best available benchmarks in a series of test problems. For the problems studied thus far, our method matches or outperforms the best benchmark we could find. In high-dimensional test problems, it significantly outperforms that benchmark, especially when the penalty parameter or the demand variability is moderate to large. The method is computationally feasible up to at least 50 dimensions, that is, 50 stockkeeping units. \n                   This paper was accepted by Christoph Loch, stochastic models and simulation. \n                   Supplemental Material: The e-companion and data files are available at https://doi.org/10.1287/mnsc.2025.05068 .",
+      "url": "https://doi.org/10.1287/mnsc.2025.05068",
+      "source": "OR-Journal",
+      "journal": "Management Science",
+      "publishedAt": "",
+      "date": "2026-12-31",
+      "title_zh": "A Computational Method for Solving the Stochastic Joint Replenishment Problem in High Dimensions",
+      "contribution_zh": "",
+      "value_zh": "",
+      "keywords": [],
+      "score": 6
+    },
     {
       "id": "2612.43594v1",
       "title": "Agentic Program Discovery with Local LLMs for Intermittent Spare-Part Demand Forecasting",

@@ -1,7 +1,15 @@
 ---
 layout: default
 ---
-2026-12-30
+2026-12-31
+
+
+### A Computational Method for Solving the Stochastic Joint Replenishment Problem in High Dimensions
+- **英文标题**: A Computational Method for Solving the Stochastic Joint Replenishment Problem in High Dimensions
+- **来源**: OR-Journal  ⭐ 6/10
+- **论文链接**: https://doi.org/10.1287/mnsc.2025.05068
+---
+## 📅 2026-12-30
 
 
 ### Agentic Program Discovery with Local LLMs for Intermittent Spare-Part Demand Forecasting
@@ -172,6 +180,3 @@ layout: default
 - **作者**: Guangya Hao, Ge Zheng, Mike Shemko
 - **论文链接**: https://arxiv.org/abs/2611.37206v1
 ---
-## 📅 2026-11-30
-
-今日无新增 OR 相关研究
