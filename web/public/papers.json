@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "papers": [
     {
       "id": "crossref:10.1287/mnsc.2025.05068",
@@ -243,26 +243,6 @@
       "source": "arxiv",
       "date": "2026-12-02",
       "title_zh": "Neuro-Symbolic Reasoning for Electronics Supply Chain Knowledge Graphs",
-      "contribution_zh": "",
-      "value_zh": "",
-      "keywords": [],
-      "score": 6
-    },
-    {
-      "id": "2611.37206v1",
-      "title": "Continual Test-Time learning in Supply Chain",
-      "summary": "Machine learning models in supply chain operations are often deployed under changing business conditions, where relationships learned from historical data may become unreliable and outcome labels are not immediately available. How deployed models can continuously adapt without external labels remains underexplored in supply chain AI research. This study investigates supply chain challenges that can be addressed through continual test-time learning and proposes a new adaptation method for evolving supply chain data environments. Evaluated on material delivery-delay prediction across four heterogeneous domains, the approach substantially improves performance after domain changes, demonstrating the potential of continual adaptation for maintaining model reliability under evolving supply chain conditions.",
-      "authors": [
-        "Guangya Hao",
-        "Ge Zheng",
-        "Mike Shemko",
-        "Ed Prosser-Snelling",
-        "Alexandra Brintrup"
-      ],
-      "link": "https://arxiv.org/abs/2611.37206v1",
-      "source": "arxiv",
-      "date": "2026-12-01",
-      "title_zh": "Continual Test-Time learning in Supply Chain",
       "contribution_zh": "",
       "value_zh": "",
       "keywords": [],

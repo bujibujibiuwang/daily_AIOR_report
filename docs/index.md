@@ -1,7 +1,10 @@
 ---
 layout: default
 ---
-2026-12-31
+2027-01-01
+
+今日无新增 OR 相关研究
+## 📅 2026-12-31
 
 
 ### A Computational Method for Solving the Stochastic Joint Replenishment Problem in High Dimensions
@@ -170,13 +173,4 @@ layout: default
 - **来源**: 📄 arXiv  ⭐ 6/10
 - **作者**: Fatemeh Elhambakhsh, Arquimedes Canedo, Arun Ramamurthy
 - **论文链接**: https://arxiv.org/abs/2611.39033v1
----
-## 📅 2026-12-01
-
-
-### Continual Test-Time learning in Supply Chain
-- **英文标题**: Continual Test-Time learning in Supply Chain
-- **来源**: 📄 arXiv  ⭐ 6/10
-- **作者**: Guangya Hao, Ge Zheng, Mike Shemko
-- **论文链接**: https://arxiv.org/abs/2611.37206v1
 ---
